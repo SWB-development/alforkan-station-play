@@ -1,0 +1,72 @@
+PLAY CONSOLE TASK: Set up your Store Listing
+============================================
+(Grow users -> Store presence -> Main store listing)
+Default language: English (United States) – en-US.
+(The app itself is in Arabic. If you later want an Arabic store page, add it
+ under "Manage translations".)
+
+App name (max 30 characters):
+ALFORKAN STATION
+
+Short description (max 80 characters):
+Book EV charging and check fuel availability at Alforkan Station
+
+Full description (max 4000 characters):
+---------------------------------------
+Charge your car at a time that suits you, and arrive without the long wait.
+
+The ALFORKAN STATION app lets you book an electric-vehicle charging slot in advance and see what the station has available before you go.
+
+⚡ Book charging in a few steps
+• Pick your car, set the current battery level and the level you want to reach.
+• The app works out the energy needed, the charging time and the estimated cost.
+• Choose a day and time from the available slots.
+
+🚗 My cars
+• Save your cars once: plate number, manufacturer, model, battery capacity and connector.
+• Book for any of your cars in seconds.
+
+📅 My bookings
+• See your upcoming and past bookings and the details of each one.
+• Cancel easily if your plans change.
+
+🔔 Reminder before your slot
+• Get a reminder 15 minutes before your charging time, and updates when charging starts, finishes or your booking changes.
+
+⛽ Fuel availability and station info
+• Check petrol and diesel availability in real time.
+• See opening hours, whether the station is open, and charging prices.
+• Open the station on the map or call the station directly.
+
+🔐 Easy, secure sign-in
+• Sign in with your phone number and a verification code — no password.
+• Or browse as a guest.
+
+No ads.
+---------------------------------------
+
+GRAPHICS (required)
+-------------------
+ App icon ............ 512 x 512 px PNG (32-bit, with alpha), max 1 MB.
+                       Use the same artwork as the launcher icon.
+ Feature graphic ..... 1024 x 500 px, JPG or 24-bit PNG (no transparency).
+                       Idea: station photo + logo + "Book your charge".
+ Phone screenshots ... at least 2, up to 8. JPG or 24-bit PNG.
+                       Portrait 9:16 recommended, e.g. 1080 x 1920 or a real
+                       phone screenshot. Sides between 320 and 3840 px.
+                       Suggested 6, in this order:
+                         1. Home (fuel availability + "Book now")
+                         2. Booking — battery levels + cost estimate
+                         3. Booking — choose day and time
+                         4. My bookings / booking details
+                         5. My cars
+                         6. Station info (hours, map, call)
+                       Use the test account so screens have content.
+ Tablet screenshots .. optional (skip unless you support tablets).
+ Video ............... optional (YouTube link).
+
+Tips
+ - Don't put words like "best", "#1", "free", "new" or prices in the app name
+   or icon — Google rejects that.
+ - The temporary name "com.forkanstation.app (unreviewed)" disappears once this
+   listing is saved and reviewed.

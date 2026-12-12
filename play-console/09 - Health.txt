@@ -1,0 +1,9 @@
+PLAY CONSOLE TASK: Health apps
+==============================
+
+Question: "Does your app have any health features?"
+Answer:   tick  "My app does not have any health features"
+          (leave every health category unticked)
+
+Why: the app books car charging and shows fuel availability. Nothing about
+medical, fitness, nutrition, sleep or mental health.

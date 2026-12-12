@@ -1,0 +1,8 @@
+PLAY CONSOLE TASK: Ads
+======================
+
+Question: "Does your app contain ads?"
+Answer:   No, my app does not contain ads
+
+(Checked in the code: the app has no ad SDK — no AdMob, no ad networks.
+ Your own station news or prices inside the app are not "ads" for this question.)

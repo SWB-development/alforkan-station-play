@@ -1,0 +1,32 @@
+PLAY CONSOLE TASK: Sign-in details (App access)
+===============================================
+(Public copy: the real test phone number and code are kept privately, not here.)
+
+Question: "Is all or some functionality in your app restricted, such as requiring
+           login, membership, location, or other authentication?"
+Answer:   All or some functionality is restricted
+
+Then click "Add instructions" and fill in:
+
+  Name:               Customer test account
+  Username / phone:   [TEST PHONE NUMBER]
+  Password / code:    [TEST CODE]
+  Any other information required to access your app?  -> paste the text below
+
+---- paste into "Any other information" ----
+The app signs in with a phone number and a one-time SMS code (no password).
+The app's interface is in Arabic; button labels are given in quotes.
+1. Open the app, swipe through the 2 intro pages, tap "تسجيل الدخول" (Sign in).
+2. Enter the phone number [TEST PHONE NUMBER] and tap "إرسال رمز التحقق" (Send code).
+3. On the code screen enter [TEST CODE] and tap "تأكيد" (Confirm).
+This test number always accepts this code; no real SMS is sent.
+Without signing in, reviewers can tap "متابعة بدون تسجيل" (Continue as guest)
+to see the home screen, fuel availability and station info. Booking a charge,
+"My cars" and "My bookings" need the signed-in account.
+---------------------------------------------
+
+Also tick: "Allow Android to use the credentials you provide for performance and
+app compatibility testing" (recommended; it helps pre-launch reports).
+
+Make sure the test account has at least one car saved so reviewers can try a
+booking quickly, and that the test code keeps working after real SMS is enabled.

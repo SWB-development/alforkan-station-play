@@ -1,0 +1,85 @@
+PLAY CONSOLE TASK: Set privacy policy
+=====================================
+
+What Google asks:   "Privacy policy URL"
+What to enter:      https://swb-development.github.io/alforkan-station-play/privacy-policy.html
+
+The page is published from the public GitHub repo SWB-development/alforkan-station-play
+(file privacy-policy.html). Fill in the [BLANKS] there (company name, e-mail,
+phone, address, date) and push — the page updates by itself.
+
+Steps:
+ 1. Open the URL above in a browser and check it loads without signing in.
+ 2. Paste it in Play Console -> App content -> Privacy policy -> Save.
+
+Below is the same policy as plain text.
+
+---------------------------------------------------------------------------
+PRIVACY POLICY — ALFORKAN STATION
+Last updated: [DATE]
+
+This policy explains what information the ALFORKAN STATION app ("the app")
+collects, why, and what you can do about it. The app is operated by
+[COMPANY / OWNER NAME] ("we", "us").
+
+1. Information we collect
+ - Phone number: used to sign you in with a one-time verification code and to
+   identify your account. Required to create an account.
+ - Name: optional. You can add it to your profile.
+ - Vehicle details you enter: plate number, manufacturer, model, battery
+   capacity and charging connector. Used to book charging and estimate time and
+   cost.
+ - Bookings: the station, charger, date, time, battery levels and status of the
+   charging sessions you book or cancel, and the notifications about them.
+ You can use parts of the app as a guest without giving any information.
+
+ We do NOT collect: your location, contacts, photos, files, payment card
+ details, advertising IDs, or browsing history. The app has no ads and no
+ third-party analytics or tracking.
+
+2. How we use it
+ - To create and secure your account and sign you in.
+ - To make, show, change and cancel your charging bookings.
+ - To send you booking reminders and updates inside the app and as phone
+   notifications.
+ - To run the station (staff see your bookings and vehicle so they can serve
+   you).
+
+3. Sharing
+ We do not sell your information and do not share it with advertisers.
+ It is seen only by us and by the station's staff. When text messages (SMS) are
+ used to send your verification code, your phone number is passed to the SMS
+ delivery provider only for that purpose. We may disclose information if the law
+ requires it.
+
+4. Storage and security
+ Your information is stored on our server and is sent over an encrypted
+ connection (HTTPS). Your sign-in session is stored on your device and lasts up
+ to 90 days, or until you sign out.
+
+5. How long we keep it
+ We keep your account information while your account is active. Booking
+ records may be kept for the station's accounting for up to [12] months after
+ your account is deleted, then removed.
+
+6. Your choices and account deletion
+ You can sign out at any time. To delete your account and its data, follow the
+ steps at https://swb-development.github.io/alforkan-station-play/delete-account.html
+ or contact us at [SUPPORT E-MAIL] / [PHONE] from the phone number on the
+ account. We will delete it within 30 days.
+
+7. Children
+ The app is meant for drivers aged 18 and over and is not directed at children.
+
+8. Notifications
+ With your permission, the app shows notifications and full-screen reminders
+ before your booking. You can turn these off in your phone's settings.
+
+9. Changes
+ If we change this policy we will update the date above and, for important
+ changes, tell you in the app.
+
+10. Contact
+ [COMPANY / OWNER NAME]
+ [ADDRESS]
+ E-mail: [SUPPORT E-MAIL]   Phone: [PHONE]

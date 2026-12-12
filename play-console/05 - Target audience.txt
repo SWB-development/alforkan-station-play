@@ -1,0 +1,17 @@
+PLAY CONSOLE TASK: Target audience and content
+==============================================
+
+Step 1 — Target age groups:
+  Tick ONLY:  18 and over
+  (Do not tick any group under 18. The app is for drivers booking car charging.
+   Ticking under-13 would put you under the Families policy with extra rules.)
+
+Step 2 — "Could your store listing unintentionally appeal to children?"
+  Answer: No
+  (Store listing uses cars, the station and charging — nothing child-oriented.
+   Avoid cartoon characters or kids' imagery in the icon and screenshots.)
+
+Step 3 — Ads / "App details" pages that may follow:
+  Nothing extra since only 18+ is selected.
+
+Save.

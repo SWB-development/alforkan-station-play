@@ -1,0 +1,34 @@
+PLAY CONSOLE TASK: Content rating (IARC questionnaire)
+======================================================
+
+Start questionnaire:
+  E-mail address:  [SUPPORT E-MAIL]   (IARC sends the rating certificate here)
+  Category:        All Other App Types
+                   (NOT "Game", NOT "Social or Communication")
+
+Answer every question NO:
+
+  Violence ............................................ No
+  Fear / horror ....................................... No
+  Sexuality / nudity .................................. No
+  Language (swearing, crude humour) ................... No
+  Controlled substances (drugs, alcohol, tobacco) ..... No
+  Gambling / simulated gambling ....................... No
+  Crude humour ........................................ No
+
+Miscellaneous section:
+  Does the app let users interact or exchange content
+  with other users (chat, posting, sharing)? .......... No
+  Does the app share the user's current physical
+  location with other users? .......................... No
+  Does the app allow users to purchase digital goods? . No
+      (charging is paid at the station, not in the app)
+  Does the app contain any Web browser / unrestricted
+  internet access? .................................... No
+  Is the app a news app? / contains news? ............. No
+  Does it contain promotional content for other
+  products (e.g. ads for tobacco/alcohol)? ............ No
+
+Save -> Next -> Submit.
+
+Expected result: Everyone / PEGI 3 / USK 0 / 3+ in all regions.

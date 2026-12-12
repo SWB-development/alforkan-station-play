@@ -1,0 +1,21 @@
+PLAY CONSOLE TASK: Select an app category and provide contact details
+=====================================================================
+(Play Console -> Grow users -> Store presence -> Store settings)
+
+App category
+  App or game:   App
+  Category:      Auto & Vehicles
+                 (closest fit for EV charging bookings + fuel availability;
+                  "Maps & Navigation" is the alternative but fits worse)
+  Tags:          pick up to 5 that Google offers, e.g.
+                 Electric vehicles / EV charging, Car services, Fuel / Gas station
+
+Store listing contact details  (shown PUBLICLY on the store page)
+  E-mail address (required):  [SUPPORT E-MAIL]
+                              tip: use a support/business address, not a personal one
+  Phone number (optional):    [STATION PHONE, international format, e.g. +963 ...]
+  Website (optional):         [WEBSITE, or leave empty]
+
+External marketing
+  "Advertise my app outside of Google Play"  -> leave ON (default) unless you
+  don't want Google to promote it.

@@ -1,0 +1,38 @@
+EXTRA QUESTIONS PLAY CONSOLE WILL ASK
+=====================================
+These show up in App content after you upload the first build (App bundle),
+because of what the app uses.
+
+1) Advertising ID
+   "Does your app use advertising ID?"  -> No
+   (No ads, no analytics, no Google Play services ads library.)
+
+2) Full-screen intent permission  (USE_FULL_SCREEN_INTENT)
+   The app uses it for the full-screen reminder 15 minutes before a booking.
+   Google only grants it automatically to ALARM-CLOCK or CALLING apps.
+   "Is your app's core functionality one of the following?"
+     -> choose the option that it is NOT an alarm/calling app (Other / None).
+   Effect: on Android 14+ the full-screen pop-up is OFF by default; the user
+   can allow it in phone settings (the app's reminder permission steps lead
+   there). Otherwise they still get a normal notification.
+   Do not claim "alarm app" — that can get the app removed.
+
+3) Exact alarms  (SCHEDULE_EXACT_ALARM)
+   No form is usually needed for this one (the user grants it in settings).
+   If Google asks, say: used to show booking reminders exactly 15 minutes
+   before a charging booking the user made.
+
+4) News apps
+   "Is your app a news app?" -> No
+
+5) Notifications (POST_NOTIFICATIONS) and boot (RECEIVE_BOOT_COMPLETED)
+   No declaration needed. Boot is used only to restore reminders after the
+   phone restarts.
+
+Before uploading the first release:
+ - Upload an Android App Bundle (.aab) signed with the app's release key.
+ - Accept "Play App Signing" when asked.
+ - Set a real version (e.g. 1.0.0) before release.
+ - New personal developer accounts must run a CLOSED TEST with at least
+   12 testers for 14 days before Production unlocks. (Organization accounts
+   don't need this.)

@@ -1,0 +1,7 @@
+PLAY CONSOLE TASK: Government apps
+==================================
+
+Question: "Is your app developed by or on behalf of a government?"
+Answer:   No
+
+(ALFORKAN STATION is a private fuel / EV-charging station app.)

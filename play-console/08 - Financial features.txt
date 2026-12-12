@@ -1,0 +1,11 @@
+PLAY CONSOLE TASK: Financial features
+=====================================
+
+Question: "Which financial features does your app provide?"
+Answer:   tick  "My app doesn't provide any financial features"
+
+Why: the app only SHOWS an estimated charging cost and prices. Payment happens
+at the station, not inside the app. There are no loans, banking, wallets,
+crypto, money transfers, insurance or in-app payments.
+
+(If you later add online payment for charging, come back and update this.)
