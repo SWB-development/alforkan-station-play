@@ -22,4 +22,4 @@ The [`play-console`](play-console) folder holds the answers for each Google Play
 | 11 | Store listing | name, descriptions, graphics sizes |
 | 12 | Extra declarations | advertising ID, full-screen intent, exact alarms |
 
-Text in `[BRACKETS]` (company name, support e-mail, phone, address, date) still needs to be filled in.
+Developer: swp (owner: Mustafa Hasria). The test phone number and code for Google's reviewers are kept privately, not in this repo.

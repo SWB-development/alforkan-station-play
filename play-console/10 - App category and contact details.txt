@@ -11,10 +11,10 @@ App category
                  Electric vehicles / EV charging, Car services, Fuel / Gas station
 
 Store listing contact details  (shown PUBLICLY on the store page)
-  E-mail address (required):  [SUPPORT E-MAIL]
+  E-mail address (required):  mustafa.hasria.dev@gmail.com
                               tip: use a support/business address, not a personal one
-  Phone number (optional):    [STATION PHONE, international format, e.g. +963 ...]
-  Website (optional):         [WEBSITE, or leave empty]
+  Phone number (optional):    (left empty)
+  Website (optional):         (left empty)
 
 External marketing
   "Advertise my app outside of Google Play"  -> leave ON (default) unless you

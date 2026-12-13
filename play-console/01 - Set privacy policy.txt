@@ -5,8 +5,7 @@ What Google asks:   "Privacy policy URL"
 What to enter:      https://swb-development.github.io/alforkan-station-play/privacy-policy.html
 
 The page is published from the public GitHub repo SWB-development/alforkan-station-play
-(file privacy-policy.html). Fill in the [BLANKS] there (company name, e-mail,
-phone, address, date) and push — the page updates by itself.
+(file privacy-policy.html). Edit and push it to update the page.
 
 Steps:
  1. Open the URL above in a browser and check it loads without signing in.
@@ -16,11 +15,11 @@ Below is the same policy as plain text.
 
 ---------------------------------------------------------------------------
 PRIVACY POLICY — ALFORKAN STATION
-Last updated: [DATE]
+Last updated: 13 December 2026
 
 This policy explains what information the ALFORKAN STATION app ("the app")
 collects, why, and what you can do about it. The app is operated by
-[COMPANY / OWNER NAME] ("we", "us").
+swp (owner: Mustafa Hasria) ("we", "us").
 
 1. Information we collect
  - Phone number: used to sign you in with a one-time verification code and to
@@ -59,13 +58,13 @@ collects, why, and what you can do about it. The app is operated by
 
 5. How long we keep it
  We keep your account information while your account is active. Booking
- records may be kept for the station's accounting for up to [12] months after
+ records may be kept for the station's accounting for up to 12 months after
  your account is deleted, then removed.
 
 6. Your choices and account deletion
  You can sign out at any time. To delete your account and its data, follow the
  steps at https://swb-development.github.io/alforkan-station-play/delete-account.html
- or contact us at [SUPPORT E-MAIL] / [PHONE] from the phone number on the
+ or e-mail us at mustafa.hasria.dev@gmail.com with the phone number on the
  account. We will delete it within 30 days.
 
 7. Children
@@ -80,6 +79,6 @@ collects, why, and what you can do about it. The app is operated by
  changes, tell you in the app.
 
 10. Contact
- [COMPANY / OWNER NAME]
- [ADDRESS]
- E-mail: [SUPPORT E-MAIL]   Phone: [PHONE]
+ swp
+ Owner: Mustafa Hasria
+ E-mail: mustafa.hasria.dev@gmail.com

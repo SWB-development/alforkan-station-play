@@ -2,7 +2,7 @@ PLAY CONSOLE TASK: Content rating (IARC questionnaire)
 ======================================================
 
 Start questionnaire:
-  E-mail address:  [SUPPORT E-MAIL]   (IARC sends the rating certificate here)
+  E-mail address:  mustafa.hasria.dev@gmail.com   (IARC sends the rating certificate here)
   Category:        All Other App Types
                    (NOT "Game", NOT "Social or Communication")
 
