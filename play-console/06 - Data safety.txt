@@ -29,7 +29,10 @@ PAGE 2 — Data types  (tick ONLY these, leave everything else unticked)
 Personal info
    [x] Name
    [x] Phone number
-   [x] Other info          (car plate number, manufacturer, model, battery, connector)
+   [x] Other info          (date of birth; car plate number, manufacturer, model,
+                            battery, connector)
+       Google's definition of "Other info" names date of birth. There is no
+       separate type for it.
 App activity
    [x] Other actions       (charging bookings and cancellations)
 
@@ -37,7 +40,7 @@ NOT collected (leave unticked): Location, Financial info, Health and fitness,
 Messages, Photos and videos, Audio, Files and docs, Calendar, Contacts,
 Web browsing, Device or other IDs, App info and performance (no crash logs /
 diagnostics are sent), E-mail address, User IDs*, Address, Race, Political or
-religious beliefs, Sexual orientation, Other personal info.
+religious beliefs, Sexual orientation.
  * The server creates its own internal account number, Google does not count
    that as you collecting a "User ID" from the user — leave unticked.
 
@@ -47,7 +50,8 @@ PAGE 3 — Answer these 4 questions for EACH ticked type
                     Collected | Shared | Ephemeral | Required/Optional | Purposes
 Name ............. Yes       | No     | No        | Optional          | App functionality, Account management
 Phone number ..... Yes       | No     | No        | Required          | App functionality, Account management
-Other info (car) . Yes       | No     | No        | Optional          | App functionality
+Other info ....... Yes       | No     | No        | Required          | App functionality, Account management
+  (birth date, car)
 Other actions .... Yes       | No     | No        | Required          | App functionality
   (bookings)
 
@@ -56,6 +60,14 @@ Notes on the answers:
    the SMS code through an SMS provider counts as a "service provider", which
    Google says is NOT sharing.
  - "Ephemeral" = No: the data is saved on the server.
+ - "Other info" is one answer for both the date of birth and the car details.
+   The date of birth is required to finish registering, so the whole type is
+   "Required", even though adding a car is optional.
+ - Date of birth: asked once at registration, saved with the customer's account,
+   seen by station staff on their dashboard. Used to know the customer's age and
+   greet them on their birthday.
+ - Submit this version of the form together with the app version that asks for
+   the date of birth.
  - Purposes: do NOT tick Advertising, Analytics, Personalization, Developer
    communications or Fraud prevention.
 

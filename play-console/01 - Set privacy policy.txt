@@ -15,7 +15,7 @@ Below is the same policy as plain text.
 
 ---------------------------------------------------------------------------
 PRIVACY POLICY — ALFORKAN STATION
-Last updated: 13 December 2026
+Last updated: 22 December 2026
 
 This policy explains what information the ALFORKAN STATION app ("the app")
 collects, why, and what you can do about it. The app is operated by
@@ -25,6 +25,9 @@ swp (owner: Mustafa Hasria) ("we", "us").
  - Phone number: used to sign you in with a one-time verification code and to
    identify your account. Required to create an account.
  - Name: optional. You can add it to your profile.
+ - Date of birth: asked once, when you register as a new customer. Used to know
+   your age and to greet you on your birthday. Required to complete
+   registration.
  - Vehicle details you enter: plate number, manufacturer, model, battery
    capacity and charging connector. Used to book charging and estimate time and
    cost.
@@ -43,18 +46,21 @@ swp (owner: Mustafa Hasria) ("we", "us").
    notifications.
  - To run the station (staff see your bookings and vehicle so they can serve
    you).
+ - To know your age and greet you on your birthday (staff see your date of birth
+   on the station's dashboard).
 
 3. Sharing
- We do not sell your information and do not share it with advertisers.
+ We do not sell your information and do not share it with advertisers. Your date
+ of birth is not sold or shared with third parties.
  It is seen only by us and by the station's staff. When text messages (SMS) are
  used to send your verification code, your phone number is passed to the SMS
  delivery provider only for that purpose. We may disclose information if the law
  requires it.
 
 4. Storage and security
- Your information is stored on our server and is sent over an encrypted
- connection (HTTPS). Your sign-in session is stored on your device and lasts up
- to 90 days, or until you sign out.
+ Your information, including your date of birth, is stored with your account on
+ our server and is sent over an encrypted connection (HTTPS). Your sign-in
+ session is stored on your device and lasts up to 90 days, or until you sign out.
 
 5. How long we keep it
  We keep your account information while your account is active. Booking
@@ -68,7 +74,9 @@ swp (owner: Mustafa Hasria) ("we", "us").
  account. We will delete it within 30 days.
 
 7. Children
- The app is meant for drivers aged 18 and over and is not directed at children.
+ The app is designed for drivers aged 18 and over and is not directed at
+ children. Younger people can also register. If they do, we collect and use the
+ same information, including their date of birth, as described in this policy.
 
 8. Notifications
  With your permission, the app shows notifications and full-screen reminders

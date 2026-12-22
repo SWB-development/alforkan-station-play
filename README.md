@@ -14,7 +14,7 @@ The [`play-console`](play-console) folder holds the answers for each Google Play
 | 03 | Ads | No ads |
 | 04 | Content rating | All Other App Types, all "No" → Everyone / 3+ |
 | 05 | Target audience | 18 and over |
-| 06 | Data safety | phone, name, car details, bookings; nothing shared; encrypted in transit |
+| 06 | Data safety | phone, name, date of birth, car details, bookings; nothing shared; encrypted in transit |
 | 07 | Government apps | No |
 | 08 | Financial features | None |
 | 09 | Health | None |

@@ -5,6 +5,13 @@ Step 1 — Target age groups:
   Tick ONLY:  18 and over
   (Do not tick any group under 18. The app is for drivers booking car charging.
    Ticking under-13 would put you under the Families policy with extra rules.)
+  Google asks who the app is DESIGNED for, not who may use it, and says not to
+  add younger groups just to make the app available to all ages. Registration
+  asks for a date of birth and also accepts younger people; section 7
+  ("Children") of the privacy policy says so.
+
+  On the same screen, leave the "Restrict Minor Access" box UNTICKED. Ticking it
+  would stop users under 18 from finding or downloading the app.
 
 Step 2 — "Could your store listing unintentionally appeal to children?"
   Answer: No
