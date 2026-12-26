@@ -16,12 +16,14 @@ Which of the following methods of account creation does your app support?
       choose it and write: "Phone number + one-time SMS code"
 Delete account URL:
    -> https://swb-development.github.io/alforkan-station-play/delete-account.html
-      (a public page that explains how to request deletion; fill in its blanks)
+      (a public page that explains how to delete the account in the app or
+       request it by e-mail)
 Do you provide a way for users to request that some or all of their data is
 deleted, without requiring them to delete their account?  -> No
 
-   !! Google also requires an in-app "Delete account" option for apps that
-   create accounts. The app does not have one yet — see 00 - READ ME FIRST.
+   Google also requires an in-app "Delete account" option for apps that
+   create accounts. The app has one from version 1.0.5:
+   "حسابي" (My account) -> "حذف الحساب" (Delete account).
 
 ---------------------------------------------------------------
 PAGE 2 — Data types  (tick ONLY these, leave everything else unticked)
